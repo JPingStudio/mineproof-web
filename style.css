@@ -11,6 +11,8 @@ body {
   margin: 0; background: var(--bg); color: var(--text);
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
 }
+/* Traditional characters have their own shapes. */
+body:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif; }
 main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
 header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
 header img { width: 56px; height: 56px; border-radius: 13px; }
